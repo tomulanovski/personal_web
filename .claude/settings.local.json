@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p public/images src/layouts src/components src/pages src/data src/styles src/content/blog .github/workflows)",
+      "Bash(mv cv_research_engineer.pdf public/)",
+      "Bash(npm run:*)"
+    ]
+  }
+}

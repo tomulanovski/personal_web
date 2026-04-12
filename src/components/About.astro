@@ -1,0 +1,23 @@
+---
+import { site } from "../data/site";
+import SectionHeading from "./SectionHeading.astro";
+---
+<section id="about" class="py-20">
+  <div class="mx-auto max-w-prose px-6 reveal">
+    <SectionHeading kicker="About" title="A bit about me" />
+
+    <div class="flex flex-col sm:flex-row gap-8 items-start">
+      <img
+        src={site.about.headshot}
+        alt={`${site.name} headshot`}
+        width="128"
+        height="128"
+        loading="lazy"
+        class="h-[200px] w-[200px] rounded-full object-cover border border-soft flex-shrink-0 bg-black/5 dark:bg-white/5"
+      />
+      <div class="space-y-4 text-fg dark:text-fg-dark leading-relaxed">
+        {site.about.paragraphs.map((p) => <p>{p}</p>)}
+      </div>
+    </div>
+  </div>
+</section>

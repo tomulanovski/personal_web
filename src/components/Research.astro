@@ -1,0 +1,13 @@
+---
+import { site } from "../data/site";
+import SectionHeading from "./SectionHeading.astro";
+import ResearchCard from "./ResearchCard.astro";
+---
+<section id="research" class="py-20">
+  <div class="mx-auto max-w-content px-6 reveal">
+    <SectionHeading kicker="Research" title="What I'm working on" />
+    <div class="grid md:grid-cols-2 gap-6">
+      {site.research.map((item) => <ResearchCard item={item} />)}
+    </div>
+  </div>
+</section>

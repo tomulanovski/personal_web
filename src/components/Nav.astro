@@ -1,0 +1,46 @@
+---
+import ThemeToggle from "./ThemeToggle.astro";
+import { site } from "../data/site";
+
+const links = [
+  { label: "About", href: "#about" },
+  { label: "Research", href: "#research" },
+  { label: "Experience", href: "#experience" },
+  { label: "Skills", href: "#skills" },
+  { label: "Contact", href: "#contact" },
+];
+---
+
+<header
+  class="sticky top-0 z-50 backdrop-blur-md bg-bg/80 dark:bg-bg-dark/80 border-b border-soft"
+>
+  <nav
+    class="mx-auto max-w-content px-6 h-16 flex items-center justify-between"
+  >
+    <a href="#top">
+      <img
+        src="/images/logo.jpeg"
+        alt={site.name}
+        class="h-10 w-auto rounded-sm"
+      />
+    </a>
+
+    <div class="flex items-center gap-1">
+      <ul class="hidden md:flex items-center gap-1 mr-2">
+        {
+          links.map((l) => (
+            <li>
+              <a
+                href={l.href}
+                class="px-3 py-2 text-sm text-muted hover:text-fg dark:hover:text-fg-dark transition-colors"
+              >
+                {l.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <ThemeToggle />
+    </div>
+  </nav>
+</header>

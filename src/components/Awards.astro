@@ -1,0 +1,33 @@
+---
+import { site } from "../data/site";
+import SectionHeading from "./SectionHeading.astro";
+---
+<section id="awards" class="py-20">
+  <div class="mx-auto max-w-content px-6 reveal">
+    <SectionHeading kicker="Recognition" title="Awards & honors" />
+    <div class="flex flex-col md:flex-row gap-10 items-start">
+      <ul class="space-y-3 flex-1">
+        {
+          site.awards.map((a) => (
+            <li class="flex gap-3 text-fg dark:text-fg-dark">
+              <span class="text-accent dark:text-accent-dark mt-0.5">★</span>
+              <span>{a.text}</span>
+            </li>
+          ))
+        }
+      </ul>
+      {
+        site.awards.find((a) => a.image) && (
+          <div class="flex-shrink-0">
+            <img
+              src={site.awards.find((a) => a.image)!.image}
+              alt="BlockchainB7 Challenge prize"
+              loading="lazy"
+              class="w-64 rounded-lg border border-soft object-cover"
+            />
+          </div>
+        )
+      }
+    </div>
+  </div>
+</section>

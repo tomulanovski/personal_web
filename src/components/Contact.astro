@@ -1,0 +1,38 @@
+---
+import { site } from "../data/site";
+import SectionHeading from "./SectionHeading.astro";
+---
+<section id="contact" class="py-20">
+  <div class="mx-auto max-w-prose px-6 reveal">
+    <SectionHeading kicker="Contact" title="Let's talk" />
+    <p class="text-muted leading-relaxed mb-8">
+      I'm open to ML research engineer and ML engineer opportunities, research
+      collaborations, and interesting conversations. The fastest way to reach me
+      is email.
+    </p>
+    <ul class="space-y-3 font-mono text-sm">
+      <li>
+        <span class="text-muted">email</span> ·{" "}
+        <a href={`mailto:${site.email}`} class="link-accent">{site.email}</a>
+      </li>
+      <li>
+        <span class="text-muted">github</span> ·{" "}
+        <a href={site.github} target="_blank" rel="noreferrer" class="link-accent"
+          >github.com/tomulanovski</a
+        >
+      </li>
+      <li>
+        <span class="text-muted">linkedin</span> ·{" "}
+        <a href={site.linkedin} target="_blank" rel="noreferrer" class="link-accent"
+          >linkedin.com/in/tom-ulanovski</a
+        >
+      </li>
+      <li>
+        <span class="text-muted">cv</span> ·{" "}
+        <a href={site.cvPath} target="_blank" rel="noreferrer" class="link-accent"
+          >download PDF</a
+        >
+      </li>
+    </ul>
+  </div>
+</section>

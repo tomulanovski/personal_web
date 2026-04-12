@@ -1,0 +1,69 @@
+---
+import { site } from "../data/site";
+import SectionHeading from "./SectionHeading.astro";
+---
+<section id="experience" class="py-20">
+  <div class="mx-auto max-w-content px-6 reveal">
+    <SectionHeading kicker="Experience" title="Education & work" />
+
+    <div class="space-y-10">
+      <div>
+        <h3 class="font-mono text-xs uppercase tracking-[0.18em] text-muted mb-4">
+          Education
+        </h3>
+        <ul class="space-y-6">
+          {
+            site.education.map((edu) => (
+              <li class="grid md:grid-cols-[1fr_auto] gap-2 border-b border-soft pb-6 last:border-none last:pb-0">
+                <div>
+                  <h4 class="font-semibold text-fg dark:text-fg-dark">
+                    {edu.degree} · <span class="font-normal">{edu.school}</span>
+                  </h4>
+                  <ul class="mt-2 space-y-1 text-sm text-muted">
+                    {edu.bullets.map((b) => (
+                      <li>{b}</li>
+                    ))}
+                  </ul>
+                </div>
+                <p class="font-mono text-xs text-muted md:text-right">
+                  {edu.period}
+                </p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-mono text-xs uppercase tracking-[0.18em] text-muted mb-4">
+          Work
+        </h3>
+        <ul class="space-y-6">
+          {
+            site.experience.map((exp) => (
+              <li class="grid md:grid-cols-[1fr_auto] gap-2 border-b border-soft pb-6 last:border-none last:pb-0">
+                <div>
+                  <h4 class="font-semibold text-fg dark:text-fg-dark">
+                    {exp.role} ·{" "}
+                    <span class="font-normal">
+                      {exp.org}
+                      {exp.location ? `, ${exp.location}` : ""}
+                    </span>
+                  </h4>
+                  <ul class="mt-2 space-y-1 text-sm text-muted">
+                    {exp.bullets.map((b) => (
+                      <li class="leading-relaxed">{b}</li>
+                    ))}
+                  </ul>
+                </div>
+                <p class="font-mono text-xs text-muted md:text-right">
+                  {exp.period}
+                </p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

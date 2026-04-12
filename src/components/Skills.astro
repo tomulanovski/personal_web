@@ -1,0 +1,44 @@
+---
+import { site } from "../data/site";
+import SectionHeading from "./SectionHeading.astro";
+---
+<section id="skills" class="py-20">
+  <div class="mx-auto max-w-content px-6 reveal">
+    <SectionHeading kicker="Toolbox" title="Skills & languages" />
+
+    <div class="grid md:grid-cols-3 gap-8">
+      {
+        site.skills.map((group) => (
+          <div>
+            <h3 class="font-mono text-xs uppercase tracking-[0.18em] text-muted mb-3">
+              {group.label}
+            </h3>
+            <ul class="flex flex-wrap gap-2">
+              {group.items.map((item) => (
+                <li class="font-mono text-xs px-2.5 py-1 rounded-md border border-soft text-fg dark:text-fg-dark">
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+    </div>
+
+    <div class="mt-10">
+      <h3 class="font-mono text-xs uppercase tracking-[0.18em] text-muted mb-3">
+        Languages
+      </h3>
+      <ul class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-fg dark:text-fg-dark">
+        {
+          site.languages.map((l) => (
+            <li>
+              <span class="font-medium">{l.label}</span>
+              <span class="text-muted"> · {l.level}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </div>
+</section>

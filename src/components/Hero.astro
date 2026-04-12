@@ -1,0 +1,51 @@
+---
+import { site } from "../data/site";
+---
+<section id="top" class="pt-24 md:pt-32 pb-16">
+  <div class="mx-auto max-w-prose px-6 reveal">
+    <p
+      class="font-mono text-xs uppercase tracking-[0.18em] text-accent dark:text-accent-dark mb-4"
+    >
+      {site.tagline}
+    </p>
+    <h1
+      class="text-4xl md:text-5xl font-semibold tracking-tight text-fg dark:text-fg-dark"
+    >
+      {site.name}
+    </h1>
+    <p class="mt-6 text-lg leading-relaxed text-muted">
+      {site.hero.intro}
+    </p>
+
+    <div class="mt-8 flex flex-wrap items-center gap-3">
+      <a
+        href={`mailto:${site.email}`}
+        class="inline-flex items-center px-4 py-2 rounded-md bg-accent text-white text-sm font-medium hover:opacity-90 transition-opacity dark:bg-accent-dark dark:text-bg-dark"
+      >
+        Get in touch
+      </a>
+      <a
+        href={site.cvPath}
+        target="_blank"
+        rel="noreferrer"
+        class="inline-flex items-center px-4 py-2 rounded-md border border-soft text-sm font-medium hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
+      >
+        Download CV
+      </a>
+      <a
+        href={site.github}
+        target="_blank"
+        rel="noreferrer"
+        class="text-sm text-muted hover:text-fg dark:hover:text-fg-dark transition-colors"
+        >GitHub</a
+      >
+      <a
+        href={site.linkedin}
+        target="_blank"
+        rel="noreferrer"
+        class="text-sm text-muted hover:text-fg dark:hover:text-fg-dark transition-colors"
+        >LinkedIn</a
+      >
+    </div>
+  </div>
+</section>
