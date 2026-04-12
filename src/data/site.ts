@@ -71,7 +71,7 @@ export const site = {
       ],
     },
     {
-      title: "How Good Is Polyploid Phylogenetic Inference and Can We Do Better",
+      title: "How Good Are Polyploid Phylogenetic Inference Methods and Can We Do Better?",
       venue: "MSc Thesis · Tel Aviv University (in progress)",
       period: "November 2024 – Present",
       summary:
@@ -90,7 +90,7 @@ export const site = {
       school: "Tel Aviv University",
       period: "November 2024 – Present",
       bullets: [
-        "Thesis: How Good Is Polyploid Phylogenetic Inference and Can We Do Better.",
+        "Thesis: How Good Are Polyploid Phylogenetic Inference Methods and Can We Do Better?",
         "Coursework: NLP, Deep Learning, ML with Graphs (GNNs), ML for Healthcare.",
       ],
     },
