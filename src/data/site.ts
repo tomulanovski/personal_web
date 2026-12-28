@@ -29,73 +29,77 @@ export type SkillGroup = { label: string; items: string[] };
 export const site = {
   name: "Tom Ulanovski",
   initials: "TU",
-  tagline: "ML Research Engineer · MSc @ Tel Aviv University",
+  tagline: "Applied Scientist @ Amazon",
   url: "https://tomulanovski.com",
   description:
-    "Personal site of Tom Ulanovski — ML research engineer working on graph-based methods for LLM embeddings and computational phylogenetics.",
+    "Personal site of Tom Ulanovski — Applied Scientist at Amazon. Research on LLM representations, graph neural networks, and computational biology.",
   email: "tom.ulanovski@gmail.com",
   phone: "+972547663341",
   github: "https://github.com/tomulanovski",
   linkedin: "https://linkedin.com/in/tom-ulanovski",
-  cvPath: "/cv_research_engineer.pdf",
+  cvPath: "/Tom_Ulanovski_CV.pdf",
   repoUrl: "https://github.com/tomulanovski/personal-web",
 
   hero: {
     intro:
-      "I'm working at the intersection of machine learning and computational biology, with a focus on graph neural networks and large language models. I build pipelines that let deep learning research translate into real-world impact.",
+      "I'm an Applied Scientist at Amazon, working on generative AI for personalization. My research covers graph neural networks, large language model representations, and computational biology.",
   },
 
   about: {
     headshot: "/images/headshot.jpeg",
     paragraphs: [
-      "I'm an MSc Computer Science student at Tel Aviv University, where my research sits at the intersection of graph neural networks, large language models, and computational biology. My thesis focuses on deep learning models for polyploid species evolutionary history.",
-      "Before TAU, I studied CS at Ben Gurion University (GPA 90.5, 3× Ashalim Program member) and spent most of 2024 as a Junior Data Scientist at RumenEra, building XGBoost models and preprocessing pipelines for multi-modal microbiome data.",
-      "I'm open for ML research engineer roles in industry, where research and engineering meet.",
-      "Outside of research, I spend a lot of my time with Panda, my dog, who keeps me busy enough outside the lab. When she lets me, I'm into basketball, snowboarding, surfing, and pretty much anything that gets the adrenaline going.",
+      "I'm an Applied Scientist at Amazon in Tel Aviv, where I build generative language models for personalization. I completed my MSc in Computer Science & Bioinformatics at Tel Aviv University, with a thesis on graph neural networks for inferring the evolutionary history of polyploid species.",
+      "Before TAU, I studied Computer Science & Bioinformatics at Ben Gurion University (GPA 90.5, 3× Ashalim Program member) and spent most of 2024 as a Data Scientist at RumenEra, building XGBoost models and preprocessing pipelines for multi-modal microbiome data.",
+      "Outside of work, I spend a lot of my time with Panda, my dog, who keeps me busy enough. When she lets me, I'm into basketball, snowboarding, surfing, and pretty much anything that gets the adrenaline going.",
     ],
   },
 
   research: [
     {
-      title: "Improving LLM Embeddings via Inter-Layer Geometry",
-      venue: "ICLR 2026 GRAM Workshop (Tiny Paper Track) · First Author",
-      period: "June 2025 – Present",
+      title: "Improving LLM Final Representations with Inter-Layer Geometry",
+      venue: "NeurIPS 2026 (Main Track) · Equal first author",
+      period: "2026",
       summary:
-        "A GNN-based method to enhance LLM embeddings for downstream NLP tasks by exploiting the geometry between transformer layers.",
+        "A lightweight graph neural network, Cayley-Encoder, that refines frozen LLM embeddings by exploiting the geometry between layers.",
       bullets: [
-        "Developed a GNN-based method to enhance LLM embeddings for downstream NLP tasks.",
-        "Evaluated on 12 datasets across 9 LLMs, comparing multiple GNN architectures and baselines.",
+        "Evaluated across 13 tasks and 13 LLMs, with accuracy gains of up to 48 percentage points while adding at most 0.1% parameters relative to the LLM.",
+        "Outperforms LoRA fine-tuning while the base model stays frozen, and remains effective in few-shot settings.",
+        "Earlier version presented at the GRaM Workshop, ICLR 2026.",
       ],
-      links: [
-        { label: "arXiv (full version)", href: "https://arxiv.org/abs/2603.22665" },
-      ],
+      links: [{ label: "arXiv", href: "https://arxiv.org/abs/2603.22665" }],
     },
     {
-      title: "How Good Are Polyploid Phylogenetic Inference Methods and Can We Do Better?",
-      venue: "MSc Thesis · Tel Aviv University (in progress)",
-      period: "November 2024 – Present",
+      title:
+        "How Reliable Are Reconstructions of Complex Polyploid Histories? A Benchmark of Phylogenetic Inference Methods",
+      venue: "bioRxiv preprint · First author",
+      period: "2026",
       summary:
-        "Large-scale benchmarking of polyploid phylogenetic inference methods, using 21 empirical datasets and extensive simulations as ground truth.",
+        "A large-scale benchmark of methods for inferring polyploid phylogenetic networks, on empirical data and extensive simulations.",
       bullets: [
-        "Benchmarked 6 inference methods across 21 empirical datasets.",
-        "Ran simulations under 9 evolutionary configurations per dataset, with the empirical datasets serving as ground truth for systematic method evaluation.",
-        "Built an automated evaluation pipeline handling preprocessing, method execution, metric computation (edit distance, topology accuracy), and cross-method validation.",
+        "Benchmarked five published methods across 12 empirical datasets and 15 simulated evolutionary scenarios built from 21 published networks.",
+        "Found substantial disagreement between methods and sharp accuracy loss in specific scenarios.",
+        "Developed GRAMPAIter, extending GRAMPA to multiple and nested polyploidization events, and two new measures for comparing phylogenetic networks.",
+      ],
+      links: [
+        { label: "bioRxiv", href: "https://doi.org/10.64898/2026.11.26.769415" },
+        { label: "Code", href: "https://github.com/tomulanovski/polyploid-benchmark" },
       ],
     },
   ] as ResearchItem[],
 
   education: [
     {
-      degree: "MSc Computer Science",
+      degree: "MSc Computer Science & Bioinformatics",
       school: "Tel Aviv University",
-      period: "November 2024 – Present",
+      period: "November 2024 – January 2027",
       bullets: [
-        "Thesis: How Good Are Polyploid Phylogenetic Inference Methods and Can We Do Better?",
+        "Thesis: Graph Neural Networks for Polyploid Evolution Inference.",
+        "GPA 96.8 / 100 · Fellow, Edmond J. Safra Center for Bioinformatics.",
         "Coursework: NLP, Deep Learning, ML with Graphs (GNNs), ML for Healthcare.",
       ],
     },
     {
-      degree: "B.Sc Computer Science",
+      degree: "BSc Computer Science & Bioinformatics",
       school: "Ben Gurion University",
       period: "October 2021 – August 2024",
       bullets: [
@@ -107,7 +111,17 @@ export const site = {
 
   experience: [
     {
-      role: "Junior Data Scientist",
+      role: "Applied Scientist",
+      org: "Amazon",
+      location: "Tel Aviv",
+      period: "October 2026 – Present",
+      bullets: [
+        "Build generative language models for the personalization platform, predicting and generating new customer interests at scale.",
+        "Deploy and evaluate these models in production, serving millions of users.",
+      ],
+    },
+    {
+      role: "Data Scientist",
       org: "RumenEra",
       location: "Beersheba",
       period: "February 2024 – October 2024",
