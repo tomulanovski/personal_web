@@ -42,13 +42,13 @@ export const site = {
 
   hero: {
     intro:
-      "I'm an Applied Scientist at Amazon, working on generative AI for personalization. My research covers graph neural networks, large language model representations, and computational biology.",
+      "I'm an Applied Scientist at Amazon, working on personalization. My research covers graph neural networks, large language model representations, and computational biology.",
   },
 
   about: {
     headshot: "/images/headshot.jpeg",
     paragraphs: [
-      "I'm an Applied Scientist at Amazon in Tel Aviv, where I build generative language models for personalization. I completed my MSc in Computer Science & Bioinformatics at Tel Aviv University, with a thesis on graph neural networks for inferring the evolutionary history of polyploid species.",
+      "I'm an Applied Scientist at Amazon in Tel Aviv, working on personalization. I completed my MSc in Computer Science & Bioinformatics at Tel Aviv University, with a thesis on graph neural networks for inferring the evolutionary history of polyploid species.",
       "Before TAU, I studied Computer Science & Bioinformatics at Ben Gurion University (GPA 90.5, 3× Ashalim Program member) and spent most of 2024 as a Data Scientist at RumenEra, building XGBoost models and preprocessing pipelines for multi-modal microbiome data.",
       "Outside of work, I spend a lot of my time with Panda, my dog, who keeps me busy enough. When she lets me, I'm into basketball, snowboarding, surfing, and pretty much anything that gets the adrenaline going.",
     ],
@@ -116,8 +116,7 @@ export const site = {
       location: "Tel Aviv",
       period: "October 2026 – Present",
       bullets: [
-        "Build generative language models for the personalization platform, predicting and generating new customer interests at scale.",
-        "Deploy and evaluate these models in production, serving millions of users.",
+        "Working on personalization.",
       ],
     },
     {
